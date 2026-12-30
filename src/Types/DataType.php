@@ -25,6 +25,7 @@ class DataType
             [
                 'array',
                 'iterable',
+                'list',
             ],
         );
     }

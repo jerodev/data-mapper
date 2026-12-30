@@ -91,6 +91,7 @@ final class MapperTest extends TestCase
 
         yield ['string', 4, '4'];
         yield ['array<string>', [4, 5], ['4', '5']];
+        yield ['list<int>', ['4', 5], [4, 5]];
 
         yield ['array<int, ' . SuitEnum::class . '>', ['8.0' => 'H', 9 => 'S'], ['8' => SuitEnum::Hearts, '9' => SuitEnum::Spades]];
 
